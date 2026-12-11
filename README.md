@@ -1,10 +1,7 @@
 ## Welcome!!!
 
-<!--
-**srirachasqlxsa/srirachasqlxsa** is a ✨ _special_ ✨ repository because i'm super cool and awesome 
 
-Here are some ideas to get you started:
-
+this is a ✨ _special_ ✨ repository because i'm super cool and awesome 
 - 🔭 I’m currently working on a choose-your-own adventure
 - 🌱 I’m currently learning how to code in python
 - 👯 I’m looking to collaborate on music projects
@@ -14,7 +11,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: She/Her
 - ⚡ Fun fact: I play guitar!
 -->Linux penguin
---> scroll for pingu
+--> scroll for pingu :D
 
 
                  .88888888:.
