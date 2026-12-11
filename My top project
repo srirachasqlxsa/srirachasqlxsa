@@ -1,3 +1,221 @@
 <iframe width="660" height="408" src="//app.tynker.com/ide/v3?type=player&p=16231075&autoPlay=no" frameborder="0" allowfullscreen></iframe>
 Name: GO GET THE GOOSE
 Project ID: 16231075
+
+code
+
+import time
+import sys
+
+print("Welcome, player, to GO GET THE GOOSE. A choose your own adventure with 5 different endings, and lots of silly fun.")
+time.sleep(5)
+user_name = input("What is your name? ")
+print("Interesting..." + user_name + "." " Nice to meet you.")
+user_age = int(input("How old are you? "))
+
+while user_age > 120 or user_age < 0:
+    user_age = int(input("Woah. That's impressive. And also impossible. Try again: "))
+
+if user_age < 18:
+    print("So you're a kid? Noted.")
+else:
+    print("So you're an adult? Noted.")
+    
+
+
+
+time.sleep(2)
+print("Now, " + user_name + ", it's time for the game to begin.")
+time.sleep(3)
+print(input("When you are done reading a line of story text, press the ENTER button to proceed. Test it out now."))
+print(input("Successful. Make sure you're reading thoroughly before continuing on. Ready to begin? "))
+print(input("Let's set the stage. It's 1808 in the wild west."))
+print(input("Your name is " + user_name + " McConnell JR. The richest rancher of the west."))
+print(input("You come from generations of wealthy, innovative ranchers, owning vast acres of land, property, farms, quarrys..."))
+print(input("...and now the family farm is in your hands."))
+print(input("Life is good, for a hard working rancher like you."))
+print(input("The income is steady, the food is plentiful, and the work brings you fullfilment, knowing that you are carrying on the family legacy."))
+print(input("It took a lot of training in order to be well-prepared and knowleadgeable for a demanding life like this."))
+print(input("But one thing that you ignored growing up, was the warning from your grandpa."))
+print(input("He always told you 'You need to be weary of people. They'll want to destroy your legacy.'"))
+print(input("'Bad choices are made when power gets to your head.'"))
+print(input("But oh, little old you. Did you listen?"))
+print(input("NO."))
+print(input("So, that's how you became the face of a ransome..."))
+print(input("Wait, I bet you think you're the one who was taken for ransome. Self important much, " + user_name + "?"))
+print(input("Anyways..."))
+print(input("So, a group of notoriously deadly bandits, named 'The Bad Bandits' visciously stole your most prized goose, Chelsea, while you were asleep in your cozy plush king sized bed."))
+print(input("You heard a loud knock in the middle of the night, and found a poster on your door, saying that you must give the Bad Bandits 10,000 dollars, or they'll roast Chelsea for dinner."))
+print(input("You've been selling stupidly good goose eggs for the past decade, "))
+print(input("breeding the geese for absolute perfection."))
+print(input("Chelsea is the best goose you've ever had."))
+print(input("Chelsea is the money maker. She's what this farm's continued legacy is built on. You're devestated that she was stolen from you."))
+print(input("It's up to you now, " + user_name + "."))
+print(input("GO GET THE GOOSE."))
+print(input("(Here's your first choice. Choices have an impact on the game's path. Read carefully, and when you're ready, enter 'A' or 'B')"))
+print("Option A: Stay in bed; surely Chelsea hasn't gone far. You'll print up some missing posters tomorrow.")
+time.sleep(3)
+print("Option B: Get your boots on and trace those Bad Bandits footsteps! There's no time for beauty sleep!")
+time.sleep(3)
+choice_one = ("A")
+choice_two = ("B")
+while True:
+    player_choice = input("What's your choice? ").strip().upper()
+    if player_choice == choice_one:
+        print("Chelsea gets fruitfully seasoned and eaten for dinner while you're dreaming about your riches.")
+        print("SLEEPYHEAD ENDING ACQUIRED.")
+        break
+    elif player_choice == choice_two:
+        print(input("You head into the brisk night."))
+        print(input("Living in such a big house comes at a cost. Sure, it's peaceful, but also isolated."))
+        print(input("You follow the path down the front of your house."))
+        break
+    else:
+        print("That's not an answer. A or B. Try again.")
+print(input("You try to listen and watch for clues. It's really dark outside, though..."))
+print(input("While lost in your thoughts and continuing down the trail, you hear what sounds like a distant goose honk..."))
+print(input("'CHELSEA???!?'"))
+print(input("You run down the path, trying to follow the sound, when you come to a fork in the road."))
+print(input("You thought you heard the sound coming from your left, but heading that way leads into a forest, off the path. You could stay on the trail, but it would be leading away from the noise."))
+print("Option A: Follow the noise, into the pitch black forest.")
+time.sleep(3)
+print("Option B: Stay safely on the path and continue searching for clues.")
+time.sleep(3)
+choice_three = ("A")
+choice_four = ("B")
+choice_five = ("A")
+choice_six = ("B")
+choice_seven = ("B")
+choice_eight = ("B")
+choice_nine = ("A")
+choice_charge = ("A")
+choice_stealth = ("B")
+while True:
+    player_choice_two = input("What's your choice? ").strip().upper()
+    if player_choice_two == choice_five:
+        print(input("You head into the dark, spooky forest..."))
+        print(input("Lucky for you, the moon isn't visible tonight. Plus, it's springtime."))
+        print(input("So not only is there no moonlight to guide your way, but even if there was..."))
+        print(input("The thick leaves of surrounding trees would still make it impossible to navigate."))
+        print(input("Unfortunately, the continued goose honks aren't much of a guide, because you keep stumbling in the dark."))
+        print(input("Each honk Chelsea emits becomes more distant, as you are left wandering in circles, alone in the dark..."))
+        print("DUMB ENDING ACQUIRED")
+        break
+    
+    elif player_choice_two == choice_four:
+        print(input("You continue on the path, not wanting to stray and potentially risk your safety."))
+        print(input("You might be arrogant, but you aren't stupid. And flashlights won't be invented for another hundred years."))
+        print(input("As you proceed, the wind carries deep rumbling laughs of men."))
+        print(input("You grow very cautious. It could be the bandits. The laughter is worryingly close."))
+        print(input("Staying on guard, the path comes to another split, a faded wooden sign, chipped and worn by rain, reads 'PROCEED LEFT INTO TOWN'"))
+        print(input("It points to the trail leading left. Continuing right leads down a clear path, into what looks like a distant camp. You can see the glowing remains of a campfire."))
+        break
+        
+print("Option A: Head into town, and try to find the sherriff. They'll be the one who can help you stop those bandits.")
+time.sleep(3)
+print("Option B: Follow the path to the camp. There could be people there who can give you clues or tell you what they've heard.")
+time.sleep(3)
+while True:
+    player_choice_three = input("What's your choice? ").strip().upper()
+    if player_choice_three == choice_seven:
+        print(input("Because you've been traveling a while, the sun is on the horizon, and you notice masked people waking up in the camp and walking around. It must be the bandits."))
+        print(input("As you approach, you think of a plan."))
+        print("Option A: Charge and start confronting")
+        time.sleep(3)
+        print("Option B: Stealthily approach.")
+        time.sleep(3)
+        while True:
+            player_choice_four = input("What's your choice? ").strip().upper()
+            if player_choice_four == choice_charge:
+                print(input("You charge foolishly into battle like an ant charging into a herd of elephants. You are immediately knocked out by a bandit."))
+                print("IDIOTIC BRAVERY ENDING ACQUIRED")
+                sys.exit()
+            elif player_choice_four == choice_stealth:
+                print(input("You stealthily approach, using shrubs and trees to your advantage"))
+                print(input("You overhear the bandits conversation. Peeking around the tree, you spot Chelsea in a cage next to the dead campfire. Two bandits lay asleep by a tent, 20 feet away. Another two stand by the crate chatting."))
+                print(input("You pick up a stick fallen from the tree, and a large pebble."))
+                print(input("Watching the both of them, you get the stick ready.. aiming for a nearby apple tree. And... "))
+                print(input("You bat the rock at the tree, and it bounces off of it, shaking the nearby branches. The bandits run towards the noise, and you take the opportunity."))
+                print(input("You run to Chelsea, grabbing her. You run and run, not looking back or stopping, running as fast as you ever have. You got the goose."))
+                print("BRAVE GOOSE GETTER ENDING ACQUIRED")
+                sys.exit
+                       
+                            
+                    
+    elif player_choice_three == choice_nine:
+        print(input("You head in to town, relieved that you'll finally be safely in civilization."))
+        print(input("Because you've been traveling a while, the sun is on the horizon, and you notice a couple vendors setting up shop, and people taking morning strolls."))
+        print(input("Proceeding through the town, you see the sheriffs office at the end of the block. You run to the door."))
+        print(input("Walking inside, you see a small woman standing at a desk, reading through something and jotting notes."))
+        print(input("You clear your throat, walking up to the desk. She doesn't notice you."))
+        print(input("'Um... ahem. Excuse me... I'm looking for the sheriff.'"))
+        print(input("Suddenly noticing you, she seems startled, looking up at you concerned. Her eyes narrow. 'Who are you?'"))
+        print(input("You look at her, confused." + "'My name is " + user_name +"." + user_name + "McConnell JR. I'm desperately needing to meet with the sherriff..'"))
+        print(input("The woman's eyes light up."))
+        print(input("'Wait! You're really " + user_name + "McConnell JR?? Gosh, I buy dozens of your goose eggs every spring. Simply divine. All my friends compliment my omelet skills-'"))
+        print(input("You interject her tangent, not wanting to waste time."))
+        print(input("'While I love to hear that my prized eggs are enjoyed, that's sort of the reason I'm here. My heirloom goose, Chelsea, has been visciously stolen by The Bad Bandits. I need to speak with the Sherriff.'"))
+        print(input("Well, looks like you found the right person. I'm the Sheriff."))
+        print(input("'PERFECT! So you'll help me? I'm pretty sure I saw their camp on the way here.' You frantically yell. She stares blankly at you. 'Well, I could help you.'"))
+        input("'...But, my work comes at a cost. If we do find this goose.... I want a free half dozen carton of eggs every month. I'll pick them up so its not inconvenient to you.'")
+        input("You bite your lip. Half a dozen? EVERY month? You aren't sure if its worth it.")
+        print("Option A: Agree to the deal and head to the bandit's camp with the Sheriff.")
+        time.sleep(3)
+        print("Option B: Refuse the egregious request, and rescue Chelsea yourself.")
+        time.sleep(3)
+        break
+        
+choice_agree = ("A")
+choice_refuse = ("B")
+choice_grab = ("A")
+choice_hide = ("B")
+
+
+while True:
+    player_choice_five = input("What's your choice? ").strip().upper()
+    if player_choice_five == choice_agree:
+        input("You both head out of town and towards the camp. It's a fresh spring day, and a slight breeze rushes past your face.")
+        input("'So....' the Sheriff starts up. 'How's farm life?'")
+        input("You look over at her blankly. 'Umm... it's fine. I just need to get Chelsea back, and THEN it'll be perfect.' You sigh, regretting ever taking Chelsea for granted.")
+        input("The sheriff notices your sad energy, and pats your back. 'Don't worry.' She smiles at you. 'We'll find her.'")
+        input("You smile back at her, but can't help feeling like her positivity is fake. She's only helping so she can get a cut of the eggs anyway...")
+        input("Soon, the camp becomes closer in view. The sheriff gets her tranquilizer ready, prepared to defend. 'Stay behind me,' she whispers.")
+        input("You both stealthily approach. The camp is seemingly abandoned, but you see a small campfire, unlit, and a crate next to it with a goose inside. The sheriff hastily walks towards it.")
+        input("'H-hey!! What are you doing??' you yell-whisper, speedwalking to catch up")
+        input("She seizes the cage, and turns her tranquilizer onto you.")
+        input("'Not a step further!' She yells, and you freeze.")
+        input("'What the heck? This was an evil plan all along?' You shout back, with your hands up.")
+        input("'Well duh, you think I'd actually help you out? I want this goose to myself!' The sheriff smiles evilly. 'See, I've been jealous this whole time. Those heirloom eggs were always meant to be MINE.'")
+        input("Little does she know you came prepared. Before she can continue monologuing, you pull out a tranquilizer and shoot a dart, neutralizing her.")
+        input("She falls over, startled, and you walk towards her.")
+        input("'REAL sheriffs don't make deals. I knew you were a fraud.' You yell at her as she becomes drowsy. 'So I stole this tranquilizer from your office before we left, when you were putting your boots on.'")
+        input("'T-then why did you even bring me along??' She yells. 'If you knew I was a phony, why'd you agree to the deal?'")
+        print("Good question, " + user_name + "." + " Why DID you bring her along?")
+        time.sleep(3)
+        input("You ignore her pestering and grab her tranquilizer from her. Then you pick up Chelsea's crate and leave the camp. Catching those bandits will have to wait another day, you suppose. All that matters is Chelsea is safe.")
+        print("EVIL SHERIFF ENDING ACQUIRED")
+        sys.exit
+    
+           
+    elif player_choice_five == choice_refuse:
+        input("You head back out of town. You wish you'd have just skipped the sherriff's office and went straight to the camp. But its too late for regrets.")
+        input("Retracing your steps eventually takes you back to the fork in the road, and this time you follow the path to camp. You begin concocting a plan.")
+        print("Option A: Charge and start confronting")
+        time.sleep(3)
+        print("Option B: Stealthily approach.")
+        time.sleep(3)
+        while True: 
+            player_choice_six = input("What's your choice? ").strip().upper()
+            if player_choice_six == choice_grab:
+                print(input("You charge foolishly into battle like an ant charging into a herd of elephants. You are immediately knocked out by a bandit."))
+                print("IDIOTIC BRAVERY ENDING ACQUIRED")
+                sys.exit()
+            elif player_choice_six == choice_hide:
+                print(input("You stealthily approach, using shrubs and trees to your advantage"))
+                print(input("You overhear the bandits conversation. Peeking around the tree, you spot Chelsea in a cage next to the dead campfire. Two bandits lay asleep by a tent, 20 feet away. Another two stand by the crate chatting."))
+                print(input("You pick up a stick fallen from the tree, and a large pebble."))
+                print(input("Watching the both of them, you get the stick ready.. aiming for a nearby apple tree. And... "))
+                print(input("You bat the rock at the tree, and it bounces off of it, shaking the nearby branches. The bandits run towards the noise, and you take the opportunity."))
+                print(input("You run to Chelsea, grabbing her. You run and run, not looking back or stopping, running as fast as you ever have. You got the goose."))
+                print("BRAVE GOOSE GETTER ENDING ACQUIRED")
+                sys.exit
